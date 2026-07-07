@@ -1,0 +1,20 @@
+# Java
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
