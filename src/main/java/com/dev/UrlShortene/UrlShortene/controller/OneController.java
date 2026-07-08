@@ -1,10 +1,9 @@
 package com.dev.UrlShortene.UrlShortene.controller;
 
-import com.dev.UrlShortene.UrlShortene.Exceptions.UrlNotFoundException;
+
 import com.dev.UrlShortene.UrlShortene.dto.UrlRequestDto;
 import com.dev.UrlShortene.UrlShortene.dto.UrlResponseDto;
-import com.dev.UrlShortene.UrlShortene.entity.UrlEntity;
-import com.dev.UrlShortene.UrlShortene.repo.UrlRepo;
+
 import com.dev.UrlShortene.UrlShortene.service.UrlService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -14,7 +13,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.net.URI;
-import java.time.LocalDateTime;
+
 
 @RestController
 @CrossOrigin(origins = "http://localhost:5173")
@@ -26,8 +25,7 @@ public class OneController {
 
 
 
-    @Value("${app.base-url}")
-    private String baseUrl;
+
 
     @PostMapping("/url")
     public ResponseEntity<UrlResponseDto> createUrl(@Valid @RequestBody UrlRequestDto request) {
