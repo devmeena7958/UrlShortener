@@ -1,39 +1,39 @@
-
-
-
-# Remove the sample form the name of file
-
-
-spring:
-  application:
-    name: UrlShortene
-
-#  Create a mongodb cluster and create a uri with add it with collection name URL_COLLECTION appName=Cluster0
-  mongodb:
-    uri:
-
-  data:
-    mongodb:
-      auto-index-creation: true
-
-
-
-#    Send custom Email to the users
-  security:
-    oauth2:
-      client:
-        registration:
-          google:
-            client-id:
-            client-secret:
-
-#  http://localhost:8080/public change it to {your URL } + /public
-app:
-  base-url: http://localhost:8080/public
-
-
-#  this will log every user and their bearer token very useful thanks to AI.
-logging:
-  level:
-    org.springframework.security: DEBUG
-    org.springframework.web: DEBUG
+#
+#
+#
+## Remove the sample form the name of file
+#
+#
+#spring:
+#  application:
+#    name: UrlShortene
+#
+##  Create a mongodb cluster and create a uri with add it with collection name URL_COLLECTION appName=Cluster0
+#  mongodb:
+#    uri:
+#
+#  data:
+#    mongodb:
+#      auto-index-creation: true
+#
+#
+#
+##    Send custom Email to the users
+#  security:
+#    oauth2:
+#      client:
+#        registration:
+#          google:
+#            client-id:
+#            client-secret:
+#
+##  http://localhost:8080/public change it to {your URL } + /public
+#app:
+#  base-url: http://localhost:8080/public
+#
+#
+##  this will log every user and their bearer token very useful thanks to AI.
+#logging:
+#  level:
+#    org.springframework.security: DEBUG
+#    org.springframework.web: DEBUG
